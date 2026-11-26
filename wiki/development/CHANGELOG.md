@@ -5,11 +5,19 @@ excerpt: All release notes in one easy to find place.
 ---
 # Changelog
 
-## Release 0.8.12 (In progress)
+## Release 0.8.12
 
 * Bugfix: The sorting of your conversations now saves correctly
 
+* Bugfix: Spoiler tags in exported html logs weren't opening when clicked. This is fixed, but you'll have to re-export any logs.
+
+* Bugfix: Choosing a custom location for your logs works again.
+
 * Bugfix: The console conversation will now scroll to bottom when you return home from another conversation
+
+* Minor performance improvements
+
+* Behind the scenes tooling & security updates
 
 ## Release 0.8.11
 
